@@ -1,0 +1,8 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet"
+"J1,J2","2","DIN41612_02x10_AB","","","","Connector_DIN:DIN41612_B3_2x10_Male_Horizontal_THT","~"
+"J3","1","USB_B_Mini","","","","Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Horizontal","~"
+"RN1","1","R_Network05","","","","Resistor_THT:R_Array_SIP6","http://www.vishay.com/docs/31509/csc.pdf"
+"SW1","1","SW_DIP_x05","","","","Button_Switch_THT:SW_DIP_SPSTx05_Slide_9.78x14.88mm_W7.62mm_P2.54mm","~"
+"U1","1","8250","","","","Package_DIP:DIP-40_W15.24mm",""
+"U2","1","7400","","","","Package_DIP:DIP-14_W7.62mm","http://www.ti.com/lit/gpn/sn7400"
+"U3","1","74LS688","","","","","http://www.ti.com/lit/gpn/sn74LS688"

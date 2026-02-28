@@ -1,0 +1,8 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet"
+"C1,C2","2","100nF","","","","Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2","~"
+"C3","1","4,7µF","","","","Capacitor_THT:CP_Radial_Tantal_D7.0mm_P5.00mm","~"
+"J1-1,J1-2","2","DIN41612_02x10_AB","","","","Connector_DIN:DIN41612_B3_2x10_Male_Horizontal_THT","~"
+"JP1","1","Jumper_3_Open","","Excluded from BOM","","Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical","~"
+"TP1","1","CS","","","","Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical","~"
+"U1","1","74LS138","","","","Package_DIP:DIP-16_W7.62mm_Socket","http://www.ti.com/lit/gpn/sn74LS138"
+"U2","1","28C256","","","","Package_DIP:DIP-28_W15.24mm","http://ww1.microchip.com/downloads/en/DeviceDoc/doc0006.pdf"
